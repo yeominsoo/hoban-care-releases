@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
-  "file": "HobanCare-Tray-1.6.0-Windows-x64.exe",
-  "size": 24226771,
-  "sha256": "26ea485152b34d5851afa32dd464163ae30ce540ba0b6f0d20ce832ebf4be84a",
-  "exeSignature": "qHo940GUpfnhY7VkyWIjWqNAvIlbR20U+qOXEDj5IOKp9eIrnrxECjDPLbPMaerxrcy7aKKidCBCAwpWXkG6Bg==",
-  "signature": "Tb+P/BTsVcrwhVmNsO3Gpn2hlU+QAqslwztY1bfbiFexMTNIiN071jDH7QUwAG8C2SO+lm6ygWXXEP9KNCSXDw=="
+  "version": "1.6.1",
+  "file": "HobanCare-Tray-1.6.1-Windows-x64.exe",
+  "size": 24230586,
+  "sha256": "205005458ac196200d3263151c91ac2fe181db3142b9224884b4eec7621bae0a",
+  "exeSignature": "pTlIqBqK8CFV6SaPPoUFj1Z/3TKwNkF/+fGUexhkS2kALEhVheDHOj09MptaUzV2Qvqoy0jhllSkGGkBAJ2iAA==",
+  "signature": "xdm3PqocTgUF69jVPGqq0GtNVSacIE1NW97qrR0e2MueSaAUiq5nQqiEVKrCU2tPUDsFJrgwng18q5JJckRWDA=="
 }
